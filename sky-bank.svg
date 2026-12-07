@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="roof" x2="100%" y2="100%">
+      <stop stop-color="#3ECF8E"/>
+      <stop offset="100%" stop-color="#2E9EF2"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="#121A2B"/>
+  <path d="M5 11 16 5l11 6v2H5z" fill="url(#roof)"/>
+  <path d="M9 16v6m7-6v6m7-6v6"
+        stroke="#3ECF8E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M6 26h20" stroke="#F2A93B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
